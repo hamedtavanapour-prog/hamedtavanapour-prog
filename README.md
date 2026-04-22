@@ -1,12 +1,13 @@
 # 👋 Hey, I'm Hamed
 > CS student · builder · caffeine-powered 🍵
 
+![Visitors](https://komarev.com/ghpvc/?username=hamedtavanapour-prog&label=profile+views&color=0e75b6&style=flat)
+
 ---
 
-🏫 **Studying at** Toronto Metropolitan University 
-📍 **Based in** Toronto, Canada 🍁 
-🔭 **Currently building** ScrumManager 🧩 
-🌱 **Exploring** ML · AI · Functional Programming
+🏫 **Studying at** Toronto Metropolitan University
+📍 **Based in** Toronto, Canada 🍁
+🌱 **Exploring** Systems Programming · ML · AI
 
 ---
 
@@ -14,16 +15,9 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat&logo=elixir&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## 🚀 Featured Project
-
-### 🧩 [ScrumManager](https://github.com/ScrumManagerTeam/ScrumManager)
-Agile project management tool · built with a team
 
 ---
 
